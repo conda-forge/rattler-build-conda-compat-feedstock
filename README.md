@@ -197,6 +197,3 @@ Feedstock Maintainers
 * [@minrk](https://github.com/minrk/)
 * [@tdejager](https://github.com/tdejager/)
 
-
-<!-- dummy commit to enable rerendering -->
-

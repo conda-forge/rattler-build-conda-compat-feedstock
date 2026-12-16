@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.4.24"
+  version: "1.4.25"
 
 package:
   name: rattler-build-conda-compat
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/prefix-dev/rattler-build-conda-compat/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: e407da116b09e1734e77cb5832400b93ab7b3b3797a22df3236ed1404a767987
+  sha256: c7f430818d3390a4aa9a516d5529e49f27ee1093f49ba8109d663a88fc4cda27
 
 build:
   number: 0
